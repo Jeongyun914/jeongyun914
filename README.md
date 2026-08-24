@@ -2,13 +2,6 @@
 
 Backend와 AI 분야를 공부하고 있는 대학생입니다.
 
-서비스의 데이터 흐름을 설계하고 AI 기능을 실제 서비스에 연결하는 과정에 관심이 있습니다.
-
-### 관심 분야
-
-- Backend Development
-- Artificial Intelligence
-- Database & API Design
 
 ### Projects
 
@@ -32,6 +25,3 @@ Backend와 AI 분야를 공부하고 있는 대학생입니다.
 
 Java 객체지향 프로그래밍과 MVC 패턴을 적용한 도서관 좌석 예약 프로젝트입니다.
 
-### Tech
-
-`Python` `FastAPI` `Node.js` `TypeScript` `PostgreSQL` `Prisma` `Git`
