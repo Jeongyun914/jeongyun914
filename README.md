@@ -9,8 +9,6 @@ Backend와 AI 분야를 공부하고 있는 대학생입니다.
 
 충북 지역의 생활환경과 지원 정책을 한곳에서 확인할 수 있는 웹 서비스입니다.
 
-백엔드·AI·프론트엔드를 연동하고 PostgreSQL과 Render를 활용해 배포했습니다.
-
 [서비스 바로가기](https://chungbuk-ollgyeo.onrender.com)
 
 #### [CARE ME](https://github.com/jeongyun914/2026_IPS_CareMe)
