@@ -5,6 +5,12 @@
 
 ### Projects
 
+#### [RecoverMap](https://github.com/Jeongyun914/recovermap)
+
+시민 신고 사진과 설명을 AI가 함께 판독해 재난 복구 우선순위 지도를 만드는 서비스입니다.
+
+[시연 영상 보기](https://youtu.be/Xqq0O440Lsg)
+
 #### [충북올겨](https://github.com/Wait-Stop/nonstop)
 
 충북 지역의 생활환경과 지원 정책을 한곳에서 확인할 수 있는 웹 서비스입니다.
