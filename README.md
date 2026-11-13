@@ -5,6 +5,16 @@
 
 ### Projects
 
+#### [MoMi](https://github.com/lamyoon815-byte/SWAITHON)
+
+**모두가 같은 작품을, 각자의 방식으로.** 저시력·색각이상 사용자를 위한 개인 맞춤 미술 감상 앱입니다.
+
+- 작품 사진·명패·QR·번호·음성으로 작품을 찾고, 색·명암·윤곽 보정과 확대를 제공합니다.
+- 개인 시각 설정, 음성 해설·영역 안내·분위기 음악, 감상 후 피드백과 관람 기록을 연결했습니다.
+- **기술:** React Native·Expo·TypeScript, FastAPI·SQLite, OpenCLIP·OpenCV, Gemini·OpenAI 음성 API
+
+[최종 소스와 실행 방법](https://github.com/lamyoon815-byte/SWAITHON#readme)
+
 #### [RecoverMap](https://github.com/Jeongyun914/recovermap)
 
 시민 신고 사진과 설명을 AI가 함께 판독해 재난 복구 우선순위 지도를 만드는 서비스입니다.
